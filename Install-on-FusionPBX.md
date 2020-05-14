@@ -6,8 +6,8 @@
 
 `./install.sh`
 
-`cd /usr/src/fusionpbx-install.sh/debian/resources/` &&
-`./letsencrypt.sh`
+`cd /usr/src/fusionpbx-install.sh/debian/resources/ &&
+./letsencrypt.sh`
 
 `cat /etc/dehydrated/certs/fusion01-pkg.XXX.it/fullchain.pem /etc/dehydrated/certs/fusion01-pkg.XXX.it/privkey.pem > /etc/freeswitch/tls/wss.pem`
 
